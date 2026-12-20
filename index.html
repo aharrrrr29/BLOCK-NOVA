@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="BLOCK NOVA - Premium Block Puzzle Game">
+  <title>BLOCK NOVA - Block Puzzle</title>
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <!-- HEADER -->
+    <header class="game-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">◆</div>
+        <div>
+          <h1>BLOCK NOVA</h1>
+          <p>PUZZLE EXPERIENCE</p>
+        </div>
+      </div>
+
+      <button type="button" id="settings-btn" class="icon-button" aria-label="Pengaturan">
+        ⚙
+      </button>
+    </header>
+
+    <!-- PLAYER INFO -->
+    <section class="player-panel">
+      <div class="player-info">
+        <div class="avatar" aria-hidden="true">N</div>
+        <div>
+          <span class="small-label">PLAYER</span>
+          <h2>Nova Player</h2>
+        </div>
+      </div>
+
+      <div class="coin-display">
+        <span aria-hidden="true">◆</span>
+        <strong id="coin-count">0</strong>
+      </div>
+    </section>
+
+    <!-- GAME TITLE -->
+    <section class="game-title">
+      <span class="eyebrow">CLASSIC MODE</span>
+      <h2>Let's Play!</h2>
+      <p>Susun blok dan raih skor tertinggi.</p>
+    </section>
+
+    <!-- SCORE -->
+    <section class="score-panel">
+      <div class="score-card main-score">
+        <span>YOUR SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+
+      <div class="score-card">
+        <span>BEST SCORE</span>
+        <strong id="best-score">0</strong>
+      </div>
+    </section>
+
+    <!-- BOARD -->
+    <main class="game-area">
+      <div class="board-wrapper">
+        <div id="game-board" class="game-board" aria-label="Papan permainan 10 kali 10"></div>
+      </div>
+
+      <!-- BLOCK TRAY -->
+      <section class="block-section">
+        <div class="section-heading">
+          <h3>YOUR BLOCKS</h3>
+          <span>DRAG TO PLAY</span>
+        </div>
+
+        <div id="block-tray" class="block-tray">
+          <div class="loading-block">
+            GAME INITIALIZING...
+          </div>
+        </div>
+      </section>
+
+      <!-- ACTION BUTTONS -->
+      <section class="action-buttons">
+        <button type="button" id="restart-btn" class="secondary-button">
+          ↻ RESTART
+        </button>
+
+        <button type="button" id="sound-btn" class="secondary-button">
+          ♪ SOUND ON
+        </button>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="game-footer">
+      <p>BLOCK NOVA © 2026</p>
+      <span>BUILT FOR PUZZLE LOVERS</span>
+    </footer>
+
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div id="settings-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="modal-content">
+      <button type="button" id="close-settings" class="close-button" aria-label="Tutup">×</button>
+
+      <h2 id="settings-title">Settings</h2>
+      <p>BLOCK NOVA Game Settings</p>
+
+      <div class="setting-row">
+        <span>Sound Effects</span>
+        <strong id="setting-sound">ON</strong>
+      </div>
+
+      <div class="setting-row">
+        <span>Game Version</span>
+        <strong>1.0.0</strong>
+      </div>
+
+      <p class="modal-note">
+        More features coming soon.
+      </p>
+    </div>
+  </div>
+
+  <!-- GAME OVER MODAL -->
+  <div id="game-over-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="game-over-title">
+    <div class="modal-content game-over-content">
+      <div class="game-over-icon" aria-hidden="true">◆</div>
+
+      <h2 id="game-over-title">GAME OVER</h2>
+      <p>Your final score</p>
+      <strong id="final-score">0</strong>
+
+      <button type="button" id="play-again-btn" class="primary-button">
+        PLAY AGAIN
+      </button>
+    </div>
+  </div>
+
+  <!-- GAME SCRIPT -->
+  <script src="./script.js" defer></script>
+
+</body>
+</html>
